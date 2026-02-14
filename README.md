@@ -1,32 +1,3 @@
-# 🎯 FOCUS FLOW - Guide de Personnalisation
-
-## 📋 Pour Chaque Nouveau Client
-
-### Étape 1 : Personnaliser les informations client
-
-Ouvrir `app.js` et modifier la section **ÉTAT GLOBAL** (ligne ~15) :
-
-```javascript
-user: {
-    name: 'Marie',  // ⬅️ NOM DU CLIENT
-    streak: 0,
-    totalCompleted: 0,
-    points: 0
-},
-```
-
-### Étape 2 : Personnaliser les projets (ligne ~23)
-
-Remplacer les 5 projets par ceux du client :
-
-```javascript
-projects: [
-    {
-        id: 1,
-        name: "Nom du projet 1",           // ⬅️ À CHANGER
-        goal: "Objectif du projet",        // ⬅️ À CHANGER
-        progress: 25,                      // ⬅️ Progression initiale
-        nextAction: "Prochaine action",    // ⬅️ À CHANGER
         impact: "Impact/importance",       // ⬅️ À CHANGER
         revenue: "Potentiel financier",    // ⬅️ À CHANGER
         color: "#6366f1",                 // ⬅️ Couleur (optionnel)
